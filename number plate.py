@@ -2,7 +2,7 @@ import cv2
 import numpy as np
 import easyocr
 
-image = cv2.imread("car.jpg")
+image = cv2.imread("carnumberplate.jpg")
 if image is None:
     raise Exception("이미지를 읽을 수 없습니다.")
 
